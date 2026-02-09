@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f2f5; /* light gray background */
+    color: #333333;
+}
+
+/* Header */
+header {
+    background-color: #274874; /* coral/orange header */
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Navigation */
+nav {
+    background-color: #5a092f; /* soft blue nav */
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    padding: 30px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+/* Section headings */
+section h2 {
+    color: #99478e; /* chocolate brown headings */
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Paragraphs */
+section p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Who We Are list */
+#who-we-are ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+#who-we-are li {
+    margin-bottom: 10px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.images {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.images img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+/* Contact */
+#contact p {
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: center;
+}
+
